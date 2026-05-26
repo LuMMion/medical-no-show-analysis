@@ -1,10 +1,10 @@
+
 # 🏥 Análise de No-Show em Consultas Médicas
 
 ## 📌 Objetivo
 Este projeto tem como objetivo analisar o comportamento de pacientes e identificar fatores associados ao não comparecimento (no-show) em consultas médicas, utilizando técnicas de análise de dados e um modelo de machine learning.
 
 ---
-
 ## 📊 Dataset
 O conjunto de dados utilizado foi o "Medical Appointment No Shows", contendo informações sobre agendamentos médicos e presença dos pacientes.
 
